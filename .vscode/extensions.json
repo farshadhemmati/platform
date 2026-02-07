@@ -3,7 +3,7 @@
     "biomejs.biome", // Biome
     "vitest.explorer", // Vitest
     "bradlc.vscode-tailwindcss", // Tailwind CSS IntelliSense
-    "pflannery.vscode-versionlens", // Version Lens
+    "legalfina.npm-version-lens", // Version Lens
     "usernamehw.errorlens", // Error Lens
     "YoavBls.pretty-ts-errors", // Pretty TypeScript Errors
     "typescriptteam.native-preview", // TypeScript Native Preview
